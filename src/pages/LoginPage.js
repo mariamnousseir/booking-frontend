@@ -16,7 +16,7 @@ export default function Login() {
       setMessage(" Login successful!");
       console.log(res.data);
       localStorage.setItem("token", res.data.token);
-      // بعد الدخول، نحوله لصفحة الـ Bookings
+      
       window.location.href = "/dashboard";
 
 

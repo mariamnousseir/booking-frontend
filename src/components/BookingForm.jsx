@@ -1,4 +1,4 @@
-// src/components/BookingForm.jsx
+
 import React, { useState } from "react";
 import { postJSON } from "./api";
 
@@ -15,7 +15,7 @@ export default function BookingForm({ user, space, onBooked }) {
     if (!user) { setErr("You must be logged in"); return; }
     if (!date) { setErr("Pick a date"); return; }
 
-    // Construct ISO datetimes in UTC (backend expects ISO)
+    
     const startISO = new Date(`${date}T${startTime}:00Z`).toISOString();
     const start = new Date(startISO);
     const end = new Date(start.getTime() + durationMins*60000);

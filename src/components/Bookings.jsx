@@ -1,4 +1,4 @@
-// src/components/Bookings.jsx
+
 import React, { useEffect, useState } from "react";
 import { getJSON } from "./api";
 
@@ -10,7 +10,7 @@ export default function Bookings({ space }) {
       try {
         const all = await getJSON("/bookings");
         const filtered = all.filter(b => b.space && b.space.id === space.id);
-        // sort by startTime
+        
         filtered.sort((a,b)=> new Date(a.startTime) - new Date(b.startTime));
         setBookings(filtered);
       } catch (e) {

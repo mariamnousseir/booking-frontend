@@ -1,4 +1,4 @@
-// src/components/Spaces.jsx
+
 import React, { useEffect, useState } from "react";
 import { getJSON } from "./api";
 
@@ -9,7 +9,7 @@ export default function Spaces({ tenant, onSelectSpace }) {
     (async ()=> {
       try {
         const all = await getJSON("/spaces");
-        // filter by tenant.id
+        
         const s = all.filter(sp => sp.tenant && sp.tenant.id === tenant.id);
         setSpaces(s);
       } catch (e) {

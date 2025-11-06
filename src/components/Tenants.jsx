@@ -1,4 +1,4 @@
-// src/components/Tenants.jsx
+
 import React, { useEffect, useState } from "react";
 import { getJSON } from "./api";
 
