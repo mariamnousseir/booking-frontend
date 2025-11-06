@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* إضافة بسيطة لتهيئة body */
+body {
+  @apply bg-gray-100 text-gray-800;
+}
+
